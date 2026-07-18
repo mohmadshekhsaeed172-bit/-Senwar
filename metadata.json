@@ -1,0 +1,6 @@
+{
+  "name": "Senwar",
+  "description": "منصة سنوار المتكاملة لتعليم البرمجة والأمن السيبراني وإدارة الأزمات والاتصال الأمني مع لوحة تحكم إدارية متكاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

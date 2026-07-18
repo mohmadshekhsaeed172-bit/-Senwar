@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Senwar</string>
+    <string name="app_desc">الأكاديمية المتكاملة للبرمجة والأمن السيبراني والاتصال الأمني للأزمات</string>
+    
+    <!-- Navigation & Tabs -->
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_academy">أكاديمية سنوار</string>
+    <string name="tab_complaints">الشكاوى والبلاغات</string>
+    <string name="tab_admin">لوحة المشرف</string>
+    
+    <!-- User Onboarding / Registration -->
+    <string name="reg_title">بوابة الهوية السيبرانية</string>
+    <string name="reg_subtitle">سجل هويتك السيبرانية للولوج إلى مسارات التدريب المتقدم وحماية بيانات منشأتك.</string>
+    <string name="reg_fullname">الاسم الكامل</string>
+    <string name="reg_phone">رقم الهاتف</string>
+    <string name="reg_email">عنوان Google الإلكتروني</string>
+    <string name="reg_submit">إنشاء الهوية ودخول الأكاديمية</string>
+    <string name="reg_error_empty">الرجاء إدخال كافة الحقول لتوثيق الهوية!</string>
+    <string name="reg_success">تم توثيق هويتك الرقمية وتأمين حسابك بنجاح!</string>
+    
+    <!-- Threat Feed (Admin Modifiable) -->
+    <string name="threat_feed_title">نظام رصد الأزمات والتهديدات</string>
+    <string name="latest_news_title">المقالات والإرشادات الفنية</string>
+    <string name="news_1_title">هندسة الاستجابة الطارئة لهجمات الفدية</string>
+    <string name="news_1_desc">دليل هندسي كامل لعزل خوادم Active Directory وحماية النسخ الاحتياطية عند اكتشاف تشفير خبيث.</string>
+    <string name="news_2_title">أمن الشيفرات البرمجية ومنافذ المدخلات</string>
+    <string name="news_2_desc">كيفية تفادي ثغرات SQL Injection و Cross-Site Scripting (XSS) أثناء كتابة التطبيقات والواجهات البرمجية.</string>
+    
+    <!-- Academy Tracks & Levels -->
+    <string name="academy_title">أكاديمية سنوار للتميز التقني</string>
+    <string name="academy_subtitle">مسارات تعليمية وتطبيقية تفاعلية للانتقال من الصفر إلى سيادة هندسة البرمجيات والأمن السيبراني.</string>
+    
+    <string name="track_prog_title">مسار هندسة البرمجيات</string>
+    <string name="track_prog_desc">إتقان بنية البرمجيات، قواعد البيانات، والترميز النظيف المتكامل.</string>
+    
+    <string name="track_cyber_title">مسار الأمن السيبراني</string>
+    <string name="track_cyber_desc">إتقان الهندسة العكسية، اختبار الاختراق والدفاع عن البنى الرقمية.</string>
+    
+    <string name="level_beginner">مستوى المبتدئين (الأساسيات)</string>
+    <string name="level_intermediate">مستوى المحترفين (التعمق فنيًا)</string>
+    <string name="level_advanced">المستوى السيادي (قائد المجال)</string>
+    
+    <string name="btn_start_level">ابدأ الدراسة الآن</string>
+    <string name="academy_quiz_title">الاختبار التقييمي للمستوى</string>
+    <string name="btn_submit_quiz">إرسال الإجابة والتقييم</string>
+    <string name="quiz_pass">تهانينا! لقد اجتزت التقييم وحصلت على نقاط الخبرة المعتمدة.</string>
+    <string name="quiz_fail">لم تجتز التقييم بنجاح. راجع المحتوى العلمي وحاول مجددًا!</string>
+    
+    <!-- Certificate -->
+    <string name="cert_title">وثيقة السيادة التكنولوجية المعتمدة</string>
+    <string name="cert_body">تشهد منصة سنوار الأكاديمية بأن الحاصل على الهوية الرقمية الموثقة قد اجتاز كافة متطلبات المسارات البرمجية والسيبرانية بكفاءة واقتدار واستحق رتبة \"سيد المجال التكنولوجي\" المعتمدة.</string>
+    <string name="cert_footer">رئيس الأكاديمية • سِنوار التقنية</string>
+    
+    <!-- Complaints & Complaints Form -->
+    <string name="comp_title">مركز الشكاوى والبلاغات الأمنية</string>
+    <string name="comp_subtitle">ارفع بلاغاتك الأمنية أو شكاواك التقنية وسيقوم مستشارينا المعتمدين بالرد والتدخل لحلها.</string>
+    <string name="comp_type_label">نوع البلاغ / الشكوى</string>
+    <string name="comp_desc_label">تفاصيل المشكلة والشكوى بدقة</string>
+    <string name="comp_submit_btn">إرسال البلاغ المشفر</string>
+    <string name="comp_empty_error">الرجاء ملء حقول الشكوى بشكل صحيح!</string>
+    <string name="comp_success">تم تسجيل الشكوى بأمان تام ومنحها رمز تتبع رقمي مشفر!</string>
+    <string name="comp_track_id">رمز التتبع:</string>
+    <string name="comp_status_pending">تحت التحقيق والفرز</string>
+    <string name="comp_status_progress">يجري التواصل والحل</string>
+    <string name="comp_status_solved">تم الحل بنجاح</string>
+    
+    <!-- Admin Control Panel -->
+    <string name="admin_title">لوحة التحكم السيادي والتحكم بالمحتوى</string>
+    <string name="admin_subtitle">خاص بمالك التطبيق (سِنوار) لإدارة الهويات، الشكاوى وتعديل المحتوى الإخباري للتطبيق.</string>
+    <string name="admin_tab_users">المستخدمين الموثقين</string>
+    <string name="admin_tab_complaints">الشكاوى الواردة</string>
+    <string name="admin_tab_content">تحديث التهديدات والأخبار</string>
+    <string name="admin_update_news">حفظ ونشر التعديلات</string>
+    <string name="admin_empty_users">لا يوجد مستخدمين مسجلين في الذاكرة المحلية حتى الآن.</string>
+    <string name="admin_empty_complaints">لا يوجد بلاغات نشطة حالياً.</string>
+    <string name="admin_news_updated">تم تحديث ونشر المحتوى التنبيهي بنجاح!</string>
+</resources>
+
